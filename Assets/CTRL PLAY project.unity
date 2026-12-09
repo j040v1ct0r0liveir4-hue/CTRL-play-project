@@ -879,10 +879,10 @@ GameObject:
   - component: {fileID: 1281494100}
   - component: {fileID: 1281494099}
   - component: {fileID: 1281494098}
-  - component: {fileID: 1281494096}
   - component: {fileID: 1281494095}
   - component: {fileID: 1281494104}
-  - component: {fileID: 1281494103}
+  - component: {fileID: 1281494107}
+  - component: {fileID: 1281494106}
   - component: {fileID: 1281494105}
   m_Layer: 0
   m_Name: Capsule
@@ -916,19 +916,6 @@ CharacterController:
   m_SkinWidth: 0.08
   m_MinMoveDistance: 0.001
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &1281494096
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1281494094}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a5d2fdb6bb6906a4ab2ada31a701e2b1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  grv: {x: 0, y: -9.81, z: 0}
 --- !u!23 &1281494098
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -1002,20 +989,6 @@ Transform:
   - {fileID: 511387734}
   m_Father: {fileID: 446306656}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1281494103
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1281494094}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bdb08c0068e4eb64c88a3d021c92723e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BaseChar
-  speed: 5
-  jumppower: 2
 --- !u!114 &1281494104
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1043,7 +1016,7 @@ MonoBehaviour:
   m_ActionEvents:
   - m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1281494103}
+      - m_Target: {fileID: 1281494107}
         m_TargetAssemblyTypeName: BaseChar, Assembly-CSharp
         m_MethodName: OnMove
         m_Mode: 0
@@ -1136,6 +1109,33 @@ MonoBehaviour:
   minZoomDistance: 1.2
   maxZoomDistance: 6
   cameraRadius: 0.45
+--- !u!114 &1281494106
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1281494094}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5d2fdb6bb6906a4ab2ada31a701e2b1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Gravity
+  grv: {x: 0, y: -9.81, z: 0}
+--- !u!114 &1281494107
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1281494094}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdb08c0068e4eb64c88a3d021c92723e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BaseChar
+  speed: 5
+  jumppower: 1.5
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
