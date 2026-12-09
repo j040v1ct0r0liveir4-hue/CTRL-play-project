@@ -5,7 +5,6 @@ public class Gravity : MonoBehaviour
 {
     [SerializeField] private Vector3 grv = new Vector3(0f, -9.81f, 0f);
 
-    // Essas duas linhas precisam estar aqui e o arquivo salvo (Ctrl + S):
     public float GravityY => grv.y;
     public Vector3 VerticalVelocity { get; set; }
 
